@@ -27,6 +27,7 @@ I speaker **Spanish and English** (Español e Inglés)
 - There's weird changes in mood, usually interactions are welcome and wanted but at any point be alone and/or not willingly to interact with certain people might happen.
 - If someone makes me uncomfortable it will be noticed by the way I act.
 - If friends have DNIUF tags at the moment I will as well request DNI to not make them feel uncomfortable.
+- I'm in a **relationship** so please be mindful of your attitude when flirting joking about that kind stuff around me or around my partner if I'm with them!
 
 ## ⚠️ I BLOCK AND HIDE FREELY!!
 If your being annoying, rude, making me feel uncomfortable or clogging screen actions will be taken.
